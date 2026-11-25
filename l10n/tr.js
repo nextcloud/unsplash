@@ -15,7 +15,7 @@ OC.L10N.register(
     "Set random image as dashboard background" : "Pano arka planı olarak rastgele bir görsel kullanılsın",
     "Set the image provider:" : "Görsel hizmeti sağlayıcısını ayarlayın:",
     "Keywords:" : "Anahtar sözcükler:",
-    "Set custom search terms. Separate multiple terms by comma." : "Özel arama terimlerini ayarlayın. Virgül ile ayırarak bir kaç terim yazabilirsiniz.",
+    "Set custom search terms. Separate multiple terms by comma." : "Özel arama terimlerini ayarlayın. Virgül ile ayırarak birkaç terim yazabilirsiniz.",
     "Token:" : "Kod:",
     "Set the required token. To get a token, visit:" : "Gerekli kodu ayarlayın. Şuradan bir kod alabilirsiniz:",
     "Unsplash: Developer Account Instructions" : "Unsplash: Geliştirici hesabı yönergesi",
