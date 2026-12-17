@@ -4,7 +4,6 @@ OC.L10N.register(
     "Splash" : "Esquitxades",
     "These images are provided by %s. Each image has it's own license." : "Aquestes imatges les proporciona %s. Cada imatge té la seva pròpia llicència.",
     "under an open license free of charge" : "sota una llicència oberta gratuïta",
-    "These images are provided %1%s by %2%s." : "Aquestes imatges es proporcionen %1%s per part de %2%s.",
     "under the terms of service" : "sota les condicions del servei",
     "Splash: Random Background Images" : "Esquitxades: imatges de fons aleatòries",
     "Saved" : "S'ha desat",

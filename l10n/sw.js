@@ -4,7 +4,6 @@ OC.L10N.register(
     "Splash" : "Nyunyiza",
     "These images are provided by %s. Each image has it's own license." : "Picha hizi zimetolewa na %s. Kila picha ina leseni yake.",
     "under an open license free of charge" : "chini ya leseni ya wazi bila malipo",
-    "These images are provided %1%s by %2%s." : "Picha hizi zimetolewa %1%s na %2%s.",
     "under the terms of service" : "chini ya masharti ya huduma",
     "Splash: Random Background Images" : "Splash: Picha za Mandhari Nasibu",
     "Saved" : "Imehifadhiwa",
