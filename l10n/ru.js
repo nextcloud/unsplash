@@ -4,6 +4,7 @@ OC.L10N.register(
     "Splash" : "Splash",
     "These images are provided by %s. Each image has it's own license." : "Эти изображения предоставлены %s. У каждого изображения своя лицензия.",
     "under an open license free of charge" : "бесплатно по открытой лицензии",
+    "These images are provided %1$s by %2$s." : "Эти изображения предоставляет %2$s %1$s.",
     "under the terms of service" : "в соответствии с условиями использования",
     "Splash: Random Background Images" : "Splash: случайные фоновые изображения",
     "Saved" : "Сохранено",

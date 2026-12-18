@@ -4,6 +4,7 @@ OC.L10N.register(
     "Splash" : "Splash",
     "These images are provided by %s. Each image has it's own license." : "Tieto obrázky poskytuje %s. Každý obrázok má svoju vlastnú licenciu.",
     "under an open license free of charge" : "pod otvorenou licenciou bezplatne",
+    "These images are provided %1$s by %2$s." : "Tieto obrázky poskytuje %2$s %1$s.",
     "under the terms of service" : "podľa podmienok služby",
     "Splash: Random Background Images" : "Splash: Náhodné obrázky na pozadí",
     "Saved" : "Uložené",
