@@ -12,9 +12,9 @@ OC.L10N.register(
     "You can customize your instance with random background images." : "Je kunt je server aanpassen met willekeurige achtergrondafbeeldingen.",
     "Here you can specify where random backgrounds should be used by default." : "Hier geef je op waar standaard willekeurige achtergronden worden gebruikt.",
     "Set random image as login background" : "Willekeurige afbeelding als achtergrond van het inlogscherm instellen",
-    "Set random image as dashboard background" : "Willekeurige afbeelding instellen als dashboardachtergrond",
+    "Set random image as dashboard background" : "Willekeurige afbeelding als achtergrond van het dashboard instellen",
     "Set the image provider:" : "Stel de afbeeldingsprovider in:",
-    "Keywords:" : "Sleutelwoorden:",
+    "Keywords:" : "Trefwoorden:",
     "Set custom search terms. Separate multiple terms by comma." : "Stel eigen zoektermen in. Scheid meerdere termen met komma's.",
     "Token:" : "Token:",
     "Set the required token. To get a token, visit:" : "Stel het vereiste token in. Een token krijg je via:",
@@ -32,6 +32,6 @@ OC.L10N.register(
     "Enable High-Visibility Mode" : "Modus voor goede zichtbaarheid inschakelen",
     "Random Background Images" : "Willekeurige achtergrondafbeeldingen",
     "%s is customized with random background images." : "%s is aangepast met willekeurige achtergrondafbeeldingen.",
-    "The images will be displayed as the background if you choose \"Default Image\" as your background." : "De afbeeldingen worden als achtergrond getoond als je \"Standaardafbeelding\" als achtergrond kiest."
+    "The images will be displayed as the background if you choose \"Default Image\" as your background." : "De afbeeldingen worden als achtergrond weergegeven als je \"Standaardafbeelding\" als achtergrond kiest."
 },
 "nplurals=2; plural=(n != 1);");
