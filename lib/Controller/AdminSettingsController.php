@@ -81,9 +81,9 @@ class AdminSettingsController extends Controller
                 $this->settings->setTint(0);
             }
         } else if ($key === 'style/strength/color') {
-            $this->settings->setColorStrength(filter_var($value, FILTER_SANITIZE_NUMBER_INT));
+            $this->settings->setColorStrength((int)filter_var($value, FILTER_SANITIZE_NUMBER_INT));
         } else if ($key === 'style/strength/blur') {
-            $this->settings->setBlurStrength(filter_var($value, FILTER_SANITIZE_NUMBER_INT));
+            $this->settings->setBlurStrength((int)filter_var($value, FILTER_SANITIZE_NUMBER_INT));
         } else if ($key === 'style/login/highvisibility') {
             if ($value) {
                 $this->settings->setHighVisibilityLogin(1);
